@@ -1,9 +1,7 @@
 
-<!-- ===================== HERO ===================== -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:071A3A,35:075985,70:1D4ED8,100:6D28D9&text=DRISS%20ELALOUI&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=WEB%20DEVELOPMENT%20%7C%20AI%20%26%20DATA%20SCIENCE&descSize=18&descAlignY=60&descColor=BAE6FD&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,35:075985,70:1D4ED8,100:6D28D9&height=250&section=header&text=DRISS%20ELALOUI&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=WEB%20DEVELOPMENT%20%7C%20AI%20%26%20DATA%20SCIENCE&descSize=18&descAlignY=65&descColor=BAE6FD&animation=fadeIn" alt="Driss Elalaoui banner" />
 
 <br/>
 
@@ -281,4 +279,33 @@ Exploring recommendation approaches to predict user interests from session inter
 
 <div align="center">
 
-### Have an idea? Let's
+### Have an idea? Let's build something interesting.
+
+I'm open to learning opportunities, technical discussions and collaboration on exciting projects.
+
+<br/>
+
+<a href="https://github.com/DrissElalaoui">
+<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/feed/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:drissaloui040@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://myportfolio-e18db.web.app/">
+<img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**"Code is the bridge between imagination and innovation."**
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:6D28D9,50:164E91,100:071A3A" />
+
+<sub>Designed & built with passion by **Driss Elalaoui** © 2026</sub>
+
+</div>
