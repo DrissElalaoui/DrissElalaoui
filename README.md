@@ -1,9 +1,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,35:075985,70:1D4ED8,100:6D28D9&height=250&section=header&text=DRISS%20ELALOUI&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=WEB%20DEVELOPMENT%20%7C%20AI%20%26%20DATA%20SCIENCE&descSize=18&descAlignY=65&descColor=BAE6FD&animation=fadeIn" alt="Driss Elalaoui banner" />
+<img width="100%" src="./banner.svg" alt="Driss Elalaoui - Web Developer, AI and Data Science" />
 
-<br/>
+<br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Web+Developer+%F0%9F%92%BB;Artificial+Intelligence+Enthusiast+%F0%9F%A4%96;Data+Science+Explorer+%F0%9F%93%8A;Building+Ideas+Through+Code+%F0%9F%9A%80" alt="Animated introduction" />
 
